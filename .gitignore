@@ -1,12 +1,10 @@
 .idea
-.vscode
 .DS_Store
 .swc
 
 node_modules
 dist
 
-.env
 **/*.tsbuildinfo
 **/lib
 */public
@@ -22,3 +20,4 @@ sync-rules.yaml
 packages/*/manifest.json
 
 .clinic
+config.bat

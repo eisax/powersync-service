@@ -15,7 +15,7 @@
   "type": "module",
   "scripts": {
     "clean": "rm -r ./dist && tsc -b --clean",
-    "build": "tsc -b"
+    "build": "node init && tsc -b"
   },
   "dependencies": {
     "@powersync/service-jsonbig": "workspace:^",

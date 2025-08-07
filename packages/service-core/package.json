@@ -10,8 +10,8 @@
   "license": "FSL-1.1-ALv2",
   "type": "module",
   "scripts": {
-    "build": "tsc -b",
-    "build:tests": "tsc -b test/tsconfig.json",
+    "build": "node init && tsc -b",
+    "build:tests": "node init && tsc -b test/tsconfig.json",
     "test": "vitest",
     "clean": "rm -rf ./dist && tsc -b --clean"
   },
