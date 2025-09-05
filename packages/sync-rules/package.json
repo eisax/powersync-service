@@ -15,9 +15,9 @@
   "type": "module",
   "scripts": {
     "clean": "rm -r ./dist && tsc -b --clean",
-    "build:tsc": "tsc -b",
-    "build": "pnpm build:tsc && node scripts/compile-schema.js",
-    "build:tests": "tsc -b test/tsconfig.json",
+    "build:tsc": "node init && tsc -b",
+    "build": "node init && pnpm build:tsc && node scripts/compile-schema.js",
+    "build:tests": "node init && tsc -b test/tsconfig.json",
     "test": "vitest"
   },
   "dependencies": {

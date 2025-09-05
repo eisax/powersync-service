@@ -10,8 +10,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -b",
-    "build:tests": "tsc -b test/tsconfig.json",
+    "build": "node init && tsc -b",
+    "build:tests": "node init && tsc -b test/tsconfig.json",
     "clean": "rm -rf ./dist && tsc -b --clean",
     "test": "vitest"
   },
