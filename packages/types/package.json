@@ -10,7 +10,7 @@
   "repository": "https://github.com/powersync-ja/powersync-service",
   "scripts": {
     "clean": "rm -r ./dist && tsc -b --clean",
-    "build": "tsc -b"
+    "build": "node init && tsc -b"
   },
   "dependencies": {
     "dedent": "^1.6.0",

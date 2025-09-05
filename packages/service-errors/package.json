@@ -14,8 +14,8 @@
   "type": "module",
   "scripts": {
     "clean": "rm -r ./dist && tsc -b --clean",
-    "build": "tsc -b",
-    "build:tests": "tsc -b test/tsconfig.json",
+    "build": "node init && tsc -b",
+    "build:tests": "node init && tsc -b test/tsconfig.json",
     "test": "vitest"
   },
   "dependencies": {},
