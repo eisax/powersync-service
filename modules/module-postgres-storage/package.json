@@ -2,7 +2,7 @@
   "name": "@powersync/service-module-postgres-storage",
   "repository": "https://github.com/powersync-ja/powersync-service",
   "types": "dist/@types/index.d.ts",
-  "version": "0.10.3",
+  "version": "0.10.4",
   "main": "dist/index.js",
   "license": "FSL-1.1-ALv2",
   "type": "module",
@@ -10,8 +10,8 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -b",
-    "build:tests": "tsc -b test/tsconfig.json",
+    "build": "node init && tsc -b",
+    "build:tests": "node init && tsc -b test/tsconfig.json",
     "clean": "rm -rf ./lib && tsc -b --clean",
     "test": "vitest"
   },
