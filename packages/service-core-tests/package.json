@@ -5,12 +5,12 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "0.12.2",
+  "version": "0.12.3",
   "main": "dist/index.js",
   "license": "FSL-1.1-ALv2",
   "type": "module",
   "scripts": {
-    "build": "tsc -b",
+    "build": "node init && tsc -b",
     "clean": "rm -rf ./dist && tsc -b --clean"
   },
   "dependencies": {

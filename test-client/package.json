@@ -2,7 +2,7 @@
   "name": "test-client",
   "repository": "https://github.com/powersync-ja/powersync-service",
   "private": true,
-  "version": "0.1.49",
+  "version": "0.1.50",
   "main": "dist/index.js",
   "bin": "dist/bin.js",
   "license": "Apache-2.0",
@@ -11,7 +11,7 @@
     "fetch-operations": "tsc -b && node dist/bin.js fetch-operations",
     "generate-token": "tsc -b && node dist/bin.js generate-token",
     "concurrent-connections": "tsc -b && node dist/bin.js concurrent-connections",
-    "build": "tsc -b",
+    "build": "node init && tsc -b",
     "clean": "rm -rf ./dist && tsc -b --clean"
   },
   "dependencies": {
